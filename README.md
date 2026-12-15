@@ -8,9 +8,9 @@ The main goal of CareLoop is to make the doctor appointment booking process simp
 
 ## 🌐 Live Demo
 
-- **Live Website:** [Add Your Vercel URL Here]
-- **Backend API:** [Add Your Render URL Here]
-- **GitHub Repository:** [Add Your GitHub Repository URL Here]
+- **Live Website:** https://doct-mern.vercel.app
+- **Backend API:** https://doct-mern.onrender.com/
+- **GitHub Repository:** https://github.com/Student-Nikhil/doct-mern
 
 ---
 
@@ -509,9 +509,8 @@ Full Stack Web Developer
 
 I enjoy building web applications and learning new technologies. CareLoop is one of my projects where I applied my frontend and backend development knowledge to solve a real-world problem.
 
-- GitHub: [Add Your GitHub Profile]
-- LinkedIn: [Add Your LinkedIn Profile]
-- Portfolio: [Add Your Portfolio Link]
+- GitHub: https://github.com/Student-Nikhil
+- LinkedIn: https://www.linkedin.com/in/nikhil-patil-b49076407
 
 ---
 ⭐ Support
